@@ -1,0 +1,213 @@
+table tilted_latitude_means_RJ
+	lineageTag: c451e279-2118-418e-8e81-90d51c5a13e9
+
+	measure 'Média Anual' = AVERAGE(tilted_latitude_means_RJ[ANNUAL])
+		lineageTag: 336a22f4-518d-4d7e-93f6-fd9dfa801345
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e6f0da9-e1c9-41f1-b191-aaf0942c5e72
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column UF
+		dataType: string
+		lineageTag: ea5a2ec7-279e-4bad-9316-4ecb3516b2a8
+		summarizeBy: none
+		sourceColumn: UF
+
+		annotation SummarizationSetBy = Automatic
+
+	column LON
+		dataType: double
+		lineageTag: 8b3058b9-d44a-4b2b-ba92-7b75a39068e6
+		summarizeBy: sum
+		sourceColumn: LON
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column LAT
+		dataType: double
+		lineageTag: 536fe8ee-cb04-40cb-98b6-872b07408219
+		summarizeBy: sum
+		sourceColumn: LAT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ANNUAL
+		dataType: int64
+		formatString: 0
+		lineageTag: 742a060e-da79-4a68-857c-80534ca1dba8
+		summarizeBy: sum
+		sourceColumn: ANNUAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column JAN
+		dataType: int64
+		formatString: 0
+		lineageTag: c48512c7-06a8-471a-90b5-cc67255c4b5e
+		summarizeBy: sum
+		sourceColumn: JAN
+
+		annotation SummarizationSetBy = Automatic
+
+	column FEB
+		dataType: int64
+		formatString: 0
+		lineageTag: d74008fc-36ef-4d82-a29b-714dea8cf56c
+		summarizeBy: sum
+		sourceColumn: FEB
+
+		annotation SummarizationSetBy = Automatic
+
+	column MAR
+		dataType: int64
+		formatString: 0
+		lineageTag: de97f58a-eec6-48a3-ad29-af535fb455fe
+		summarizeBy: sum
+		sourceColumn: MAR
+
+		annotation SummarizationSetBy = Automatic
+
+	column APR
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d0349f1-ba70-4b26-9c8c-8021b271396d
+		summarizeBy: sum
+		sourceColumn: APR
+
+		annotation SummarizationSetBy = Automatic
+
+	column MAY
+		dataType: int64
+		formatString: 0
+		lineageTag: a6ec9916-da1e-4959-921f-f82f50ee5f1d
+		summarizeBy: sum
+		sourceColumn: MAY
+
+		annotation SummarizationSetBy = Automatic
+
+	column JUN
+		dataType: int64
+		formatString: 0
+		lineageTag: a5cc7eec-2000-480f-8a66-6f9735f2c887
+		summarizeBy: sum
+		sourceColumn: JUN
+
+		annotation SummarizationSetBy = Automatic
+
+	column JUL
+		dataType: int64
+		formatString: 0
+		lineageTag: 0e4d1708-7621-4e9b-86a4-17398ec0c0f4
+		summarizeBy: sum
+		sourceColumn: JUL
+
+		annotation SummarizationSetBy = Automatic
+
+	column AUG
+		dataType: int64
+		formatString: 0
+		lineageTag: 382fcda5-bfcb-41e8-a7c7-97098a878cf6
+		summarizeBy: sum
+		sourceColumn: AUG
+
+		annotation SummarizationSetBy = Automatic
+
+	column SEP
+		dataType: int64
+		formatString: 0
+		lineageTag: a00f66b7-5430-4fc5-a679-e24bc64678b6
+		summarizeBy: sum
+		sourceColumn: SEP
+
+		annotation SummarizationSetBy = Automatic
+
+	column OCT
+		dataType: int64
+		formatString: 0
+		lineageTag: d6bb491c-9a64-47fd-abf9-300c18f0fb3a
+		summarizeBy: sum
+		sourceColumn: OCT
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOV
+		dataType: int64
+		formatString: 0
+		lineageTag: 9bf6710e-8401-42a7-a84e-833421ed0db2
+		summarizeBy: sum
+		sourceColumn: NOV
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEC
+		dataType: int64
+		formatString: 0
+		lineageTag: ef7599af-4393-4c62-96b6-4a7aef76d7bc
+		summarizeBy: sum
+		sourceColumn: DEC
+
+		annotation SummarizationSetBy = Automatic
+
+	column Lon_trocado
+		dataType: double
+		lineageTag: 45ccedbf-f07e-4ffb-abf9-9b4779182f1c
+		summarizeBy: sum
+		sourceColumn: Lon_trocado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Lat_trocado
+		dataType: double
+		lineageTag: 35519674-eb19-4755-93a0-ae704c6d0320
+		summarizeBy: sum
+		sourceColumn: Lat_trocado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Annual kWh'
+		dataType: double
+		lineageTag: cdfd8888-f2db-4bdb-9510-7219c10bd5b2
+		summarizeBy: sum
+		sourceColumn: Annual kWh
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition tilted_latitude_means_RJ = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\matsi\EDA Projects\Atlas Energia Solar - 2017\TILTED_LATITUDE_RJ_(csv)\TILTED_LATITUDE_RJ\tilted_latitude_means_RJ.csv"),[Delimiter=";", Columns=17, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"ID", Int64.Type}, {"UF", type text}, {"LON", Int64.Type}, {"LAT", Int64.Type}, {"ANNUAL", Int64.Type}, {"JAN", Int64.Type}, {"FEB", Int64.Type}, {"MAR", Int64.Type}, {"APR", Int64.Type}, {"MAY", Int64.Type}, {"JUN", Int64.Type}, {"JUL", Int64.Type}, {"AUG", Int64.Type}, {"SEP", Int64.Type}, {"OCT", Int64.Type}, {"NOV", Int64.Type}, {"DEC", Int64.Type}}),
+				    #"Tipo Alterado com Localidade" = Table.TransformColumnTypes(#"Tipo Alterado", {{"LON", type number}}, "en-US"),
+				    #"Tipo Alterado com Localidade1" = Table.TransformColumnTypes(#"Tipo Alterado com Localidade", {{"LAT", type number}}, "en-US"),
+				    #"Tipo Alterado com Localidade2" = Table.TransformColumnTypes(#"Tipo Alterado com Localidade1", {{"LON", type number}}, "en-US"),
+				    #"Divisão Inserida" = Table.AddColumn(#"Tipo Alterado com Localidade2", "Lon_trocado", each [LON] / 10000, type number),
+				    #"Divisão Inserida1" = Table.AddColumn(#"Divisão Inserida", "Lat_trocado", each [LAT] / 10000, type number),
+				    #"Colunas Reordenadas" = Table.ReorderColumns(#"Divisão Inserida1",{"ID", "UF", "LON", "Lon_trocado", "LAT", "Lat_trocado", "ANNUAL", "JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"}),
+				    #"Divisão Inserida2" = Table.AddColumn(#"Colunas Reordenadas", "Annual kWh", each [ANNUAL] / 1000, type number)
+				in
+				    #"Divisão Inserida2"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

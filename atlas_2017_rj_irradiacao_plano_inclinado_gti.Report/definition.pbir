@@ -1,0 +1,8 @@
+{
+  "version": "4.0",
+  "datasetReference": {
+    "byPath": {
+      "path": "../atlas_2017_rj_irradiacao_plano_inclinado_gti.SemanticModel"
+    }
+  }
+}
